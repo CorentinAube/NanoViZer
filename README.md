@@ -228,7 +228,7 @@ Try this following command line after have downloaded samtools.
 ```bash
 samtools sort -o fichier.sorted.bam fichier.bam
 ```
-**- Results without data**
+**- Results without data**  
 If the results page opens and displays a summary with read counts, but the plots are empty, this may indicate that the reads were not aligned using the appropriate settings. Please refer to Section 5.1 for details on the recommended alignment parameters.  
   
 
